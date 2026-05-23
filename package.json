@@ -1,0 +1,16 @@
+{
+  "name": "ai-mental-health-journal",
+  "version": "1.0.0",
+  "description": "Therapeutic journaling assistant using Xiaomi MiMo with mood tracking",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "ai",
+    "xiaomi",
+    "mimo"
+  ],
+  "author": "mail-eth",
+  "license": "MIT"
+}
