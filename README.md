@@ -7,7 +7,6 @@ Therapeutic journaling assistant using Xiaomi MiMo with mood tracking
 - Powered by Xiaomi MiMo API
 - Simple and intuitive interface
 - Real-time processing
-- Token consumption: 250K tokens/day
 
 ## 🚀 Quick Start
 
